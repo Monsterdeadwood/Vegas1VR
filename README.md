@@ -9,6 +9,10 @@
 
 Try the original Mexico missions with a tracked MP5N. The two test routes cover firing, reloading and a grenade throw in Mexico / 01, then hand contact near a wall in Mexico / 04.
 
+[![Left and right eye views during a grenade test in Mexico](assets/gameplay.png)](assets/gameplay.png)
+
+*Left and right eye views during a grenade test in Mexico.*
+
 ### Getting started
 
 Open the portable EXE on Windows x64. If needed, use **Browse** to select `Binaries\R6Vegas_Game.exe` from Rainbow Six Vegas 1.06. Choose **Mexico / 01**, **Normal**, then **Play in VR** with your system OpenXR runtime and Touch controllers ready.
